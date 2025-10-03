@@ -1,16 +1,18 @@
-## Hi there 👋
+# 🔧 Development Security Hub
 
-<!--
-**miyatonami17/miyatonami17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Secure Development & DevSecOps Engineering
 
-Here are some ideas to get you started:
+![DevSecOps](https://img.shields.io/badge/Focus-DevSecOps-blue)
+![Code Security](https://img.shields.io/badge/Area-Secure_Development-green)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+DevSecOps engineer specializing in secure development practices, code security analysis, and security integration in development pipelines. Focused on SAST/DAST tools and secure SDLC.
+
+## Expertise Areas
+- Secure development methodologies
+- DevSecOps pipeline integration
+- Code security analysis tools
+- Security automation in CI/CD
+
+## Current Focus
+Developing security tools for development pipelines and secure coding practices.
